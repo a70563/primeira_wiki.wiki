@@ -56,7 +56,13 @@ Caso queiram escrever um " bocado de código na mesma linha `print("HelloWorld!"
 
 Se for necessário uma listagem de código, deve-se usar três `
 
-```
+```python
 if __name__ == '__main__':
     print("Hello World!")
 ```
+
+## Links
+
+* [UALG](https://ualg.pt)
+* [GOOGLE](https://google.com)
+* Um link para o ficheiro [README](../blob/main/README.md) no mesmo repositório
