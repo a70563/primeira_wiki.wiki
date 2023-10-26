@@ -48,4 +48,4 @@ Pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
 ## Citação de texto 
 > To be or not to be 
 >
-> - William Shakespear
+> -William Shakespear
