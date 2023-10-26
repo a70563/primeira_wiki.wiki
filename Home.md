@@ -37,3 +37,15 @@ Pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
 3. Ovos
    1. cozidos
    2. crus
+
+## formatação
+
+* _itálico_, escrevendo o texyo entre dois _
+* **negrito**, utilizando dois ** no inicio e dois ** no fim
+* ~~rasurado~~, é obtifo com dois ~~ no inicios e dois ~~ no fim
+* ``fonte monosespaçada´´
+
+## Citação de texto 
+> To be or not to be 
+>
+> - William Shakespear
